@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T12:54:55.374679+00:00",
-  "updated_at_jst": "2026/12/02 12:54 JST",
+  "updated_at": "2026-12-03T15:39:14.628357+00:00",
+  "updated_at_jst": "2026/12/03 15:39 JST",
   "garmin_time": "5/18/2026 2:03:00 PM",
   "lat": 27.969786,
   "lng": 86.918763,
@@ -13,7 +13,7 @@
   "current_waypoint_name": "キャンプ3（C3）",
   "progress_pct": 74,
   "status": "ASCENDING",
-  "day_count": 243,
+  "day_count": 244,
   "current_location_label": "キャンプ3（C3）　7,303m",
   "route": [
     {
